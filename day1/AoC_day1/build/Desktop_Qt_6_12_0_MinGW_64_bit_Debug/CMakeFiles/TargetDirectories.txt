@@ -1,0 +1,7 @@
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/AoC_day1.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+C:/Users/timmy/Desktop/elektronica-ICT/cpp_programming/AdventOfCode2026/day1/AoC_day1/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
