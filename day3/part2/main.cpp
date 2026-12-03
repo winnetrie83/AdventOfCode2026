@@ -12,6 +12,7 @@ int main()
     vector<string> grid;
     string lijn;
 
+    //We lezen elk lijntje in van het bestand
     while (getline(bestand, lijn)){
         grid.push_back(lijn);
     }
@@ -20,6 +21,7 @@ int main()
     int breedte = grid[0].size();
     int aantal = 0;
 
+    //hier komen de for loops, tromgeroffel!
     for (int y = 0; y < hoogte; y++){
         for (int x = 0; x < breedte; x++){
 
