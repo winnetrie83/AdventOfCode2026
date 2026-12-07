@@ -69,9 +69,9 @@ int main()
                 char komma;
                 string referentie;
 
-                ss << negeer << negeer << x << komma << y << negeer << referentie;
+                ss >> negeer >> negeer >> x >> komma >> y >> negeer >> referentie;
 
-                for (int j; j < instructies.size(); j++){
+                for (int j=0; j < locaties.size(); j++){
                     if (locaties[j].naam == referentie && locaties[j].gevonden){
                         locaties[i].x = locaties[j].x + x;
                         locaties[i].y = locaties[j].y + y;
@@ -90,7 +90,32 @@ int main()
                 string referentie1;
                 string referentie2;
 
-                ss << negeer << negeer << negeer << referentie1 << negeer << referentie2;
+                ss >> negeer >> negeer >> negeer >> referentie1 >> negeer >> referentie2;
+
+                int index1 = -1;
+                int index2 = -1;
+
+                for(int j=0; j< locaties.size(); j++){
+
+                    if (locaties[j].gevonden){
+                        if (locaties[j].naam == referentie1){
+                            index1 = j;
+                        }
+                        if (locaties[j].naam == referentie2){
+                            index2 = j;
+                        }
+                    }
+                    if (index1 != -1 && index2 != -1){
+                        break;
+                    }
+
+                }
+                if (index1 != -1 && index2 != -1){
+
+                    locaties[i].x = (locaties[index1].x + locaties[index2].x)/2;
+                    locaties[i].y = (locaties[index1].y + locaties[index2].y)/2;
+                    locaties[i].gevonden = true;
+                }
 
                 //berekenTussenpositie();
 
@@ -102,6 +127,19 @@ int main()
         }
 
 
+    }
+
+    for (int i = 0; i < locaties.size(); i++){
+
+        if (locaties[i].naam == "SHOVEL" && locaties[i].gevonden){
+            //deel 1
+            cout << "De locatie van SHOVEL is op coordinaten: " << locaties[i].x << "," << locaties[i].y << endl;
+
+        }
+        if (locaties[i].naam == "X" && locaties[i].gevonden){
+            //deel 2 (Dit werkt nog niet, omdat we X niet simpelweg kunnen bereken)
+            cout << "De locatie van X is op coordinaten: " << locaties[i].x << "," << locaties[i].y << endl;
+        }
     }
 
 
